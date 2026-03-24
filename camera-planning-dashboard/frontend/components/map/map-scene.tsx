@@ -24,6 +24,25 @@ function sampleColor(sample: SampleRecord): [number, number, number, number] {
   return [255, 99, 132, 200];
 }
 
+function samplePopupHtml(sample: SampleRecord): string {
+  const details = [
+    `<strong>${sample.carrierName}</strong>`,
+    `${sample.networkType}${sample.nrMode ? ` · ${sample.nrMode}` : ""}`,
+    `${sample.signalDbm ?? "n/a"} dBm`,
+    sample.rsrp != null ? `RSRP ${sample.rsrp}` : null,
+    sample.rsrq != null ? `RSRQ ${sample.rsrq}` : null,
+    sample.sinr != null ? `SINR ${sample.sinr}` : null,
+    sample.rssi != null ? `RSSI ${sample.rssi}` : null,
+    sample.pci != null ? `PCI ${sample.pci}` : null,
+    sample.arfcn != null ? `ARFCN ${sample.arfcn}` : null,
+    sample.timingAdvance != null ? `TA ${sample.timingAdvance}` : null,
+    sample.isNrSecondaryPresent != null ? `NR secondary ${sample.isNrSecondaryPresent ? "yes" : "no"}` : null,
+    new Date(sample.timestamp).toLocaleString()
+  ].filter(Boolean);
+
+  return `<div style="font-size:12px;line-height:1.45">${details.join("<br/>")}</div>`;
+}
+
 export function MapScene({
   data,
   className
@@ -104,9 +123,7 @@ export function MapScene({
             if (!object) return;
             const next = new Popup({ closeButton: false, closeOnClick: false })
               .setLngLat([object.longitude, object.latitude])
-              .setHTML(
-                `<div style="font-size:12px"><strong>${object.carrierName}</strong><br/>${object.networkType}<br/>${object.signalDbm ?? "n/a"} dBm<br/>${new Date(object.timestamp).toLocaleString()}</div>`
-              )
+              .setHTML(samplePopupHtml(object))
               .addTo(instanceRef.current);
             popupRef.current = next;
           }

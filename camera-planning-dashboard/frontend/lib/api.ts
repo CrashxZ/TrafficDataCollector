@@ -216,6 +216,11 @@ export async function importSamplesToDatabase(datasetName: string, samples: Samp
         rsrp: sample.rsrp,
         rsrq: sample.rsrq,
         sinr: sample.sinr,
+        timing_advance: sample.timingAdvance,
+        pci: sample.pci,
+        arfcn: sample.arfcn,
+        nr_mode: sample.nrMode,
+        is_nr_secondary_present: sample.isNrSecondaryPresent,
         device_id: sample.deviceId,
         collector_id: sample.collectorId
       }))
@@ -257,6 +262,11 @@ export function geoJsonToSamples(collection: DashboardGeoJson): SampleRecord[] {
         rsrp: numberOrNull(properties.rsrp ?? properties.signal_dbm),
         rsrq: numberOrNull(properties.rsrq),
         sinr: numberOrNull(properties.sinr),
+        timingAdvance: numberOrNull(properties.timing_advance),
+        pci: numberOrNull(properties.pci),
+        arfcn: numberOrNull(properties.arfcn),
+        nrMode: valueOrNull(properties.nr_mode),
+        isNrSecondaryPresent: booleanOrNull(properties.is_nr_secondary_present),
         signalDbm: numberOrNull(properties.signal_dbm ?? properties.rsrp ?? properties.rssi),
         deviceId: valueOrNull(properties.device_id ?? properties.device_model),
         collectorId: valueOrNull(properties.collector_id),
@@ -273,4 +283,13 @@ function numberOrNull(value: unknown) {
 
 function valueOrNull(value: unknown) {
   return value == null || value === "" ? null : String(value);
+}
+
+function booleanOrNull(value: unknown) {
+  if (value == null || value === "") return null;
+  if (typeof value === "boolean") return value;
+  const normalized = String(value).trim().toLowerCase();
+  if (["true", "1", "yes"].includes(normalized)) return true;
+  if (["false", "0", "no"].includes(normalized)) return false;
+  return null;
 }

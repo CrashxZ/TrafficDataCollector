@@ -14,6 +14,11 @@ export type SampleRecord = {
   rsrp?: number | null;
   rsrq?: number | null;
   sinr?: number | null;
+  timingAdvance?: number | null;
+  pci?: number | null;
+  arfcn?: number | null;
+  nrMode?: string | null;
+  isNrSecondaryPresent?: boolean | null;
   signalDbm?: number | null;
   deviceId?: string | null;
   collectorId?: string | null;

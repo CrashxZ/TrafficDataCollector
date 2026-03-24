@@ -77,6 +77,15 @@ class ExportManager(
             "signal_dbm",
             "signal_asu",
             "signal_level_0_to_4",
+            "rssi",
+            "rsrp",
+            "rsrq",
+            "sinr",
+            "timing_advance",
+            "pci",
+            "arfcn",
+            "nr_mode",
+            "is_nr_secondary_present",
             "carrier_name",
             "is_roaming",
             "device_model",
@@ -100,6 +109,15 @@ class ExportManager(
                 sample.signalDbm,
                 sample.signalAsu,
                 sample.signalLevel0To4,
+                sample.rssi,
+                sample.rsrp,
+                sample.rsrq,
+                sample.sinr,
+                sample.timingAdvance,
+                sample.pci,
+                sample.arfcn,
+                sample.nrMode,
+                sample.isNrSecondaryPresent,
                 sample.carrierName,
                 sample.isRoaming,
                 sample.deviceModel,
@@ -149,6 +167,15 @@ class ExportManager(
                                 putNullable("signal_dbm", sample.signalDbm)
                                 putNullable("signal_asu", sample.signalAsu)
                                 putNullable("signal_level_0_to_4", sample.signalLevel0To4)
+                                putNullable("rssi", sample.rssi)
+                                putNullable("rsrp", sample.rsrp)
+                                putNullable("rsrq", sample.rsrq)
+                                putNullable("sinr", sample.sinr)
+                                putNullable("timing_advance", sample.timingAdvance)
+                                putNullable("pci", sample.pci)
+                                putNullable("arfcn", sample.arfcn)
+                                putNullable("nr_mode", sample.nrMode)
+                                putNullable("is_nr_secondary_present", sample.isNrSecondaryPresent)
                                 putNullable("carrier_name", sample.carrierName)
                                 putNullable("is_roaming", sample.isRoaming)
                                 put("device_model", sample.deviceModel)
@@ -200,6 +227,15 @@ class ExportManager(
                                         putNullable("signal_dbm", sample.signalDbm)
                                         putNullable("signal_asu", sample.signalAsu)
                                         putNullable("signal_level_0_to_4", sample.signalLevel0To4)
+                                        putNullable("rssi", sample.rssi)
+                                        putNullable("rsrp", sample.rsrp)
+                                        putNullable("rsrq", sample.rsrq)
+                                        putNullable("sinr", sample.sinr)
+                                        putNullable("timing_advance", sample.timingAdvance)
+                                        putNullable("pci", sample.pci)
+                                        putNullable("arfcn", sample.arfcn)
+                                        putNullable("nr_mode", sample.nrMode)
+                                        putNullable("is_nr_secondary_present", sample.isNrSecondaryPresent)
                                         putNullable("carrier_name", sample.carrierName)
                                         putNullable("is_roaming", sample.isRoaming)
                                         put("device_model", sample.deviceModel)

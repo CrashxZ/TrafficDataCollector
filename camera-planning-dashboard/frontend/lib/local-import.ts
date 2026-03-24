@@ -37,6 +37,11 @@ export function samplesToGeoJson(samples: SampleRecord[]): DashboardGeoJson {
         rsrp: sample.rsrp,
         rsrq: sample.rsrq,
         sinr: sample.sinr,
+        timing_advance: sample.timingAdvance,
+        pci: sample.pci,
+        arfcn: sample.arfcn,
+        nr_mode: sample.nrMode,
+        is_nr_secondary_present: sample.isNrSecondaryPresent,
         device_id: sample.deviceId,
         collector_id: sample.collectorId
       }
@@ -145,6 +150,11 @@ function normalizeSampleRow(row: Record<string, unknown>, index: number): Sample
     rsrp: numberValue(row.rsrp ?? row.signal_dbm),
     rsrq: numberValue(row.rsrq),
     sinr: numberValue(row.sinr),
+    timingAdvance: numberValue(row.timing_advance),
+    pci: numberValue(row.pci),
+    arfcn: numberValue(row.arfcn),
+    nrMode: stringValue(row.nr_mode),
+    isNrSecondaryPresent: booleanValue(row.is_nr_secondary_present),
     signalDbm: numberValue(row.signal_dbm ?? row.rsrp ?? row.rssi),
     deviceId: stringValue(row.device_id ?? row.device_model),
     collectorId: stringValue(row.collector_id),
@@ -198,4 +208,13 @@ function numberValue(value: unknown): number | null {
 function stringValue(value: unknown): string | null {
   if (value == null || value === "") return null;
   return String(value);
+}
+
+function booleanValue(value: unknown): boolean | null {
+  if (value == null || value === "") return null;
+  if (typeof value === "boolean") return value;
+  const normalized = String(value).trim().toLowerCase();
+  if (["true", "1", "yes"].includes(normalized)) return true;
+  if (["false", "0", "no"].includes(normalized)) return false;
+  return null;
 }

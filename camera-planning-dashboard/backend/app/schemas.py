@@ -35,6 +35,11 @@ class SampleIn(BaseModel):
     rsrp: float | None = None
     rsrq: float | None = None
     sinr: float | None = None
+    timing_advance: int | None = None
+    pci: int | None = None
+    arfcn: int | None = None
+    nr_mode: str | None = None
+    is_nr_secondary_present: bool | None = None
     device_id: str | None = None
     collector_id: str | None = None
 
@@ -60,6 +65,11 @@ class SampleOut(BaseModel):
     rsrp: float | None
     rsrq: float | None
     sinr: float | None
+    timing_advance: int | None = None
+    pci: int | None = None
+    arfcn: int | None = None
+    nr_mode: str | None = None
+    is_nr_secondary_present: bool | None = None
     device_id: str | None
     collector_id: str | None
 

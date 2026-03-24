@@ -9,6 +9,7 @@ import { ThemeToggle } from "@/components/layout/theme-toggle";
 const navigation = [
   { href: "/dashboard", label: "Dashboard" },
   { href: "/map", label: "Map" },
+  { href: "/advanced", label: "Advanced" },
   { href: "/locations", label: "Locations" },
   { href: "/ingest", label: "Ingest" },
   { href: "/settings", label: "Settings" }

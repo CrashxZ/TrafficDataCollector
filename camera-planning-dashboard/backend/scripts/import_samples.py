@@ -36,6 +36,11 @@ def normalize_sample(payload: dict, session_id: uuid.UUID | None = None) -> Samp
         rsrp=_float_or_none(payload.get("rsrp")),
         rsrq=_float_or_none(payload.get("rsrq")),
         sinr=_float_or_none(payload.get("sinr")),
+        timing_advance=_int_or_none(payload.get("timing_advance")),
+        pci=_int_or_none(payload.get("pci")),
+        arfcn=_int_or_none(payload.get("arfcn")),
+        nr_mode=payload.get("nr_mode"),
+        is_nr_secondary_present=_bool_or_none(payload.get("is_nr_secondary_present")),
         device_id=payload.get("device_id") or payload.get("device_model"),
         collector_id=payload.get("collector_id"),
         is_low_quality_gps=(_float_or_none(payload.get("horizontal_accuracy_m") or payload.get("gps_accuracy")) or 0) > 30,
@@ -85,6 +90,19 @@ def _int_or_none(value):
     if value in (None, ""):
         return None
     return int(float(value))
+
+
+def _bool_or_none(value):
+    if value in (None, ""):
+        return None
+    if isinstance(value, bool):
+        return value
+    lowered = str(value).strip().lower()
+    if lowered in {"true", "1", "yes"}:
+        return True
+    if lowered in {"false", "0", "no"}:
+        return False
+    return None
 
 
 if __name__ == "__main__":

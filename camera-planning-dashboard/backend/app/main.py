@@ -4,6 +4,7 @@ from fastapi.responses import ORJSONResponse
 
 from app.api.router import api_router
 from app.core.config import settings
+from app.db import run_startup_migrations
 
 app = FastAPI(
     title=settings.app_name,
@@ -20,6 +21,11 @@ app.add_middleware(
 )
 
 app.include_router(api_router)
+
+
+@app.on_event("startup")
+def startup() -> None:
+    run_startup_migrations()
 
 
 @app.get("/health")
