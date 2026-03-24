@@ -13,6 +13,7 @@ camera-planning-dashboard/frontend/.next/
 camera-planning-dashboard/backend/.venv/
 camera-planning-dashboard/backend/__pycache__/
 camera-planning-dashboard/backend/app/__pycache__/
+camera-planning-dashboard/backend/app/core/__pycache__/
 camera-planning-dashboard/backend/app/api/__pycache__/
 camera-planning-dashboard/backend/app/services/__pycache__/
 camera-planning-dashboard/backend/scripts/__pycache__/
