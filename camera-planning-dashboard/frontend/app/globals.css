@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-ink text-slate-100 antialiased;
+  background-image:
+    radial-gradient(circle at top left, rgba(46, 170, 220, 0.14), transparent 28%),
+    radial-gradient(circle at top right, rgba(255, 184, 77, 0.1), transparent 18%),
+    linear-gradient(145deg, #07111c, #08131f 42%, #091728);
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+html:not(.dark) body {
+  color: #0f172a;
+  background-image:
+    radial-gradient(circle at top left, rgba(46, 170, 220, 0.12), transparent 26%),
+    radial-gradient(circle at top right, rgba(255, 184, 77, 0.12), transparent 18%),
+    linear-gradient(145deg, #f6fbff, #eef4fa 45%, #e4edf6);
+}
+
+* {
+  scrollbar-color: #2b5679 #08131f;
+}
+
+.panel {
+  @apply rounded-2xl border border-white/10 bg-panel/85 shadow-panel backdrop-blur;
+}
+
+.muted {
+  @apply text-slate-400;
+}
+
+.metric-label {
+  @apply text-xs uppercase tracking-[0.22em] text-slate-400;
+}
+
+.input-shell {
+  @apply rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-slate-100 outline-none transition focus:border-accent/70 focus:ring-2 focus:ring-accent/20;
+}
+
+.button-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-accent px-4 py-2 text-sm font-medium text-slate-950 transition hover:bg-sky-300;
+}
+
+.button-subtle {
+  @apply inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-slate-100 transition hover:bg-white/10;
+}
+
+.maplibregl-popup-content {
+  color: #111827;
+}
+
+html:not(.dark) * {
+  scrollbar-color: #94a3b8 #dbe7f3;
+}
+
+html:not(.dark) .panel {
+  background: rgba(255, 255, 255, 0.86);
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+html:not(.dark) .button-subtle {
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+html:not(.dark) .button-primary {
+  color: #0f172a;
+}
+
+html:not(.dark) .input-shell {
+  color: #0f172a;
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(148, 163, 184, 0.35);
+}
+
+html:not(.dark) .metric-label,
+html:not(.dark) .muted,
+html:not(.dark) .text-slate-400 {
+  color: #475569 !important;
+}
+
+html:not(.dark) .text-slate-300,
+html:not(.dark) .text-slate-200 {
+  color: #334155 !important;
+}
+
+html:not(.dark) .text-white {
+  color: #0f172a !important;
+}
+
+html:not(.dark) .text-slate-950 {
+  color: #0f172a !important;
+}
+
+html:not(.dark) .bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+}
+
+html:not(.dark) .border-white\/10 {
+  border-color: rgba(148, 163, 184, 0.28) !important;
+}
+
+html:not(.dark) .bg-chrome\/60 {
+  background-color: rgba(241, 245, 249, 0.82) !important;
+}

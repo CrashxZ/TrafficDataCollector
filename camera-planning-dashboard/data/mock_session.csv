@@ -1,0 +1,6 @@
+session_id,sample_time_utc,latitude,longitude,horizontal_accuracy_m,speed_mps,heading_deg,network_generation,radio_technology_raw,signal_dbm,signal_asu,signal_level_0_to_4,carrier_name,is_roaming,device_model,os_version,app_version,notes
+pilot-walk-storrs-loop-001,2026-03-12T15:00:00Z,41.808941,-72.249228,4.2,0.7,92.0,LTE,LTE,-88,32,3,Mock Carrier,false,Pixel 8,Android 15,0.1.0,"North Eagleville approach"
+pilot-walk-storrs-loop-001,2026-03-12T15:00:04Z,41.809102,-72.248901,3.9,1.1,96.0,LTE,LTE,-81,39,4,Mock Carrier,false,Pixel 8,Android 15,0.1.0,"North Eagleville approach"
+pilot-walk-storrs-loop-001,2026-03-12T15:00:08Z,41.809288,-72.248531,5.6,1.4,101.0,NR,NR_NSA,-97,24,2,Mock Carrier,false,Pixel 8,Android 15,0.1.0,"Transition near intersection"
+pilot-walk-storrs-loop-001,2026-03-12T15:00:12Z,41.809447,-72.248212,7.8,0.9,106.0,LTE,LTE,-108,15,1,Mock Carrier,false,Pixel 8,Android 15,0.1.0,"Southbound curb lane"
+pilot-walk-storrs-loop-001,2026-03-12T15:00:17Z,41.809615,-72.247884,4.8,1.0,113.0,LTE,LTE,-98,22,2,Mock Carrier,false,Pixel 8,Android 15,0.1.0,"Southbound curb lane"

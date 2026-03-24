@@ -1,0 +1,130 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.249228, 41.808941]
+      },
+      "properties": {
+        "session_id": "pilot-walk-storrs-loop-001",
+        "sample_time_utc": "2026-03-12T15:00:00Z",
+        "horizontal_accuracy_m": 4.2,
+        "speed_mps": 0.7,
+        "heading_deg": 92.0,
+        "network_generation": "LTE",
+        "radio_technology_raw": "LTE",
+        "signal_dbm": -88,
+        "signal_asu": 32,
+        "signal_level_0_to_4": 3,
+        "carrier_name": "Mock Carrier",
+        "is_roaming": false,
+        "device_model": "Pixel 8",
+        "os_version": "Android 15",
+        "app_version": "0.1.0",
+        "notes": "North Eagleville approach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.248901, 41.809102]
+      },
+      "properties": {
+        "session_id": "pilot-walk-storrs-loop-001",
+        "sample_time_utc": "2026-03-12T15:00:04Z",
+        "horizontal_accuracy_m": 3.9,
+        "speed_mps": 1.1,
+        "heading_deg": 96.0,
+        "network_generation": "LTE",
+        "radio_technology_raw": "LTE",
+        "signal_dbm": -81,
+        "signal_asu": 39,
+        "signal_level_0_to_4": 4,
+        "carrier_name": "Mock Carrier",
+        "is_roaming": false,
+        "device_model": "Pixel 8",
+        "os_version": "Android 15",
+        "app_version": "0.1.0",
+        "notes": "North Eagleville approach"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.248531, 41.809288]
+      },
+      "properties": {
+        "session_id": "pilot-walk-storrs-loop-001",
+        "sample_time_utc": "2026-03-12T15:00:08Z",
+        "horizontal_accuracy_m": 5.6,
+        "speed_mps": 1.4,
+        "heading_deg": 101.0,
+        "network_generation": "NR",
+        "radio_technology_raw": "NR_NSA",
+        "signal_dbm": -97,
+        "signal_asu": 24,
+        "signal_level_0_to_4": 2,
+        "carrier_name": "Mock Carrier",
+        "is_roaming": false,
+        "device_model": "Pixel 8",
+        "os_version": "Android 15",
+        "app_version": "0.1.0",
+        "notes": "Transition near intersection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.248212, 41.809447]
+      },
+      "properties": {
+        "session_id": "pilot-walk-storrs-loop-001",
+        "sample_time_utc": "2026-03-12T15:00:12Z",
+        "horizontal_accuracy_m": 7.8,
+        "speed_mps": 0.9,
+        "heading_deg": 106.0,
+        "network_generation": "LTE",
+        "radio_technology_raw": "LTE",
+        "signal_dbm": -108,
+        "signal_asu": 15,
+        "signal_level_0_to_4": 1,
+        "carrier_name": "Mock Carrier",
+        "is_roaming": false,
+        "device_model": "Pixel 8",
+        "os_version": "Android 15",
+        "app_version": "0.1.0",
+        "notes": "Southbound curb lane"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.247884, 41.809615]
+      },
+      "properties": {
+        "session_id": "pilot-walk-storrs-loop-001",
+        "sample_time_utc": "2026-03-12T15:00:17Z",
+        "horizontal_accuracy_m": 4.8,
+        "speed_mps": 1.0,
+        "heading_deg": 113.0,
+        "network_generation": "LTE",
+        "radio_technology_raw": "LTE",
+        "signal_dbm": -98,
+        "signal_asu": 22,
+        "signal_level_0_to_4": 2,
+        "carrier_name": "Mock Carrier",
+        "is_roaming": false,
+        "device_model": "Pixel 8",
+        "os_version": "Android 15",
+        "app_version": "0.1.0",
+        "notes": "Southbound curb lane"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "session_id": "pilot-walk-storrs-loop-001",
+  "sample_count": 5,
+  "duration_seconds": 17,
+  "average_signal_dbm": -94.4,
+  "min_signal_dbm": -108,
+  "max_signal_dbm": -81,
+  "network_generation_share": {
+    "LTE": 0.8,
+    "NR": 0.2
+  },
+  "notes": "Mock data for UConn Storrs campus collector pilot."
+}
